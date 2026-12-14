@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Weights of inappropriate edge sets must vanish, and edges outside the graph have no required marginal.",
+      "clause": "source-claim",
+      "conclusion": "For every actual edge, the total weight of matchings containing it equals two ninths.",
+      "definitions": "The real weights are nonnegative and sum to one. Positive weights are supported on two-removable matchings.",
+      "dependencies": "Complementing Legault's spanning subgraphs gives matchings because all retained vertex degrees are at least two. Lemma 2.3 supplies vertex connectivity.",
+      "hypotheses": "The graph is connected, cubic and three-edge-connected. Explicit connectedness excludes empty vertex types.",
+      "nonvacuity": "The complete graph on four vertices is a cubic three-edge-connected example with several allowed matchings.",
+      "quantifiers": "For each simple three-edge-connected cubic graph an entire probability law is chosen on its finite collection of edge sets.",
+      "scope_and_credit": "Lemma 4.3 is the complementary form of Philippe Legault's Theorem 1, arXiv version one.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b6342f4e8bcfb39c45c25631b23b13eb4ee7094453fab16ee171f89122bd63c5",
+  "repository": "lean4human/L4H-20261214-061859-2BDC-CubicTwoRemovableMatchingUniformEdgeMarginals",
+  "reviewer_operation": "site-review-c8tl1D0jWCd52c8c2yjOhIaV3A211kf0ulBhwweOaTw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "For each simple three-edge-connected cubic graph an entire probability law is chosen on its finite collection of edge sets. The real weights are nonnegative and sum to one. Positive weights are supported on two-removable matchings. The graph is connected, cubic and three-edge-connected. Explicit connectedness excludes empty vertex types. For every actual edge, the total weight of matchings containing it equals two ninths. Weights of inappropriate edge sets must vanish, and edges outside the graph have no required marginal. The complete graph on four vertices is a cubic three-edge-connected example with several allowed matchings.",
+  "source_digest": "dadebef6da5c93dd301f44cc50fa93c66d23fc51c988e7fcf9f1f60aba6a433d",
+  "target_id": "proposition"
+}
