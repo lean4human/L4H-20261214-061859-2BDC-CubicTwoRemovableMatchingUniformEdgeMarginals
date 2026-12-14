@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "94c0ecba859f0ee8be3209f851623326e88725be1a398e6f2387524e20e9916a",
-      "source": {
-        "revision": "75a7e6f794a21126f5f4a82b6e9bbbcbdb137317",
-        "path": "README.md",
-        "sha256": "dadebef6da5c93dd301f44cc50fa93c66d23fc51c988e7fcf9f1f60aba6a433d",
-        "authors": [
-          "Hojin Chu",
-          "Shinya Fujita"
-        ],
-        "locator": "Page 8, Lemma 4.3",
-        "prior_credit": "Legault proved the spanning-subgraph marginals. Chu and Fujita give the complementary matching form."
-      },
       "reading": {
         "en": {
           "statement": "A three-edge-connected cubic graph has a probability distribution on its two-removable matchings such that each edge has selection probability $2/9$.",
@@ -36,7 +23,44 @@
           "title": "二可移除匹配的等边际分布",
           "value": "该条核对原文给出的图论结论及其量词。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Check the exact order threshold and integer rounding in the statement where applicable. A cubic graph with four vertices is the complete graph.",
+        "correspondence": {
+          "conclusion": "A three-edge-connected cubic graph has a probability distribution on its two-removable matchings such that each edge has selection probability $2/9$.",
+          "correspondence": "This result supplies the precise graph-theoretic assertion stated in lemma 4.3.",
+          "definitions": "The selected target file gives the finite graph definitions.",
+          "hypotheses": "Graphs, connectivity and matchings have the scope stated in this result. The order is the number of vertices. The vertex and edge versions of connectivity use their respective deletion rules.",
+          "reviewer": "site-review-c8tl1D0jWCd52c8c2yjOhIaV3A211kf0ulBhwweOaTw",
+          "scope": "Page 8, Lemma 4.3",
+          "source_statement": "probability distribution"
+        },
+        "dependencies": "Mathlib finite sets, graphs and walks. Multigraph targets label individual edges.",
+        "domains": "Finite vertex sets. Multigraph edge identities and weight domains are explicit where used.",
+        "evidence": {
+          "audit_sha256": "d9e1f7df9f2dc32a37293bf3dd8c5599b3796d98ae8d9fad6dc8ca6df875d652",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b6342f4e8bcfb39c45c25631b23b13eb4ee7094453fab16ee171f89122bd63c5"
+        },
+        "nonvacuity": "Complete and bipartite cubic graphs supply simple finite controls. Larger-order universal claims quantify every graph above the threshold.",
+        "preparer": "site-publication-75a7e6f794a21126f5f4a82b6e9bbbcbdb137317",
+        "reviewer": "site-review-c8tl1D0jWCd52c8c2yjOhIaV3A211kf0ulBhwweOaTw",
+        "source_sha256": "dadebef6da5c93dd301f44cc50fa93c66d23fc51c988e7fcf9f1f60aba6a433d",
+        "target_digest": "94c0ecba859f0ee8be3209f851623326e88725be1a398e6f2387524e20e9916a"
+      },
+      "source": {
+        "authors": [
+          "Hojin Chu",
+          "Shinya Fujita"
+        ],
+        "locator": "Page 8, Lemma 4.3",
+        "path": "README.md",
+        "prior_credit": "Legault proved the spanning-subgraph marginals. Chu and Fujita give the complementary matching form.",
+        "revision": "75a7e6f794a21126f5f4a82b6e9bbbcbdb137317",
+        "sha256": "dadebef6da5c93dd301f44cc50fa93c66d23fc51c988e7fcf9f1f60aba6a433d"
+      },
+      "state": "ready",
+      "target_digest": "94c0ecba859f0ee8be3209f851623326e88725be1a398e6f2387524e20e9916a"
     }
   }
 }
