@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-061859-2BDC-CubicTwoRemovableMatchingUniformEdgeMarginals",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "94c0ecba859f0ee8be3209f851623326e88725be1a398e6f2387524e20e9916a",
+      "source": {
+        "revision": "75a7e6f794a21126f5f4a82b6e9bbbcbdb137317",
+        "path": "README.md",
+        "sha256": "dadebef6da5c93dd301f44cc50fa93c66d23fc51c988e7fcf9f1f60aba6a433d",
+        "authors": [
+          "Hojin Chu",
+          "Shinya Fujita"
+        ],
+        "locator": "Page 8, Lemma 4.3",
+        "prior_credit": "Legault proved the spanning-subgraph marginals. Chu and Fujita give the complementary matching form."
+      },
+      "reading": {
+        "en": {
+          "statement": "A three-edge-connected cubic graph has a probability distribution on its two-removable matchings such that each edge has selection probability $2/9$.",
+          "title": "Uniform edge marginals for two-removable matchings",
+          "value": "This result supplies the precise graph-theoretic assertion stated in lemma 4.3."
+        },
+        "zh": {
+          "statement": "三边连通三正则图的二可移除匹配上存在一个概率分布，使每条边被选中的概率都是 $2/9$。",
+          "title": "二可移除匹配的等边际分布",
+          "value": "该条核对原文给出的图论结论及其量词。"
+        }
+      }
+    }
+  }
 }
